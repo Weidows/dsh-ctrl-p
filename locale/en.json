@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Ctrl+P quick open",
+    "description": "Press Ctrl+P to search projects and sessions by keyword, then open the chosen one."
+  }
+}

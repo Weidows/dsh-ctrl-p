@@ -1,0 +1,10 @@
+# dsh-ctrl-p - loader patch.
+#
+# One insert: the row that owns the bundle. The host half is intentionally empty
+# (the palette needs no route); the browser half mounts itself into the host's
+# `shell.overlay` slot and claims Ctrl+P. Nothing here overrides an existing
+# row, so the patch composes with any user-side layer.
+
+- insert:
+    - id: dsh-ctrl-p
+      name: dsh-ctrl-p
