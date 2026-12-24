@@ -2,6 +2,8 @@
 
 DeepSeek Harness Web 的 Ctrl+P 快速打开：像 VS Code 一样，用关键词跳到项目或会话。
 
+本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
+
 ## 用法
 
 | 操作 | 效果 |
@@ -34,7 +36,15 @@ DeepSeek Harness Web 的 Ctrl+P 快速打开：像 VS Code 一样，用关键词
 
 ## 安装
 
-在 **插件** 页选择「添加插件」，指向本目录（或把目录放好后选择它）。安装后刷新页面，`Ctrl+P` 即生效。
+```bash
+# from npm
+dsh plugin --profile web add dsh-ctrl-p
+
+# from source
+dsh plugin --profile web add github:Weidows/dsh-ctrl-p
+```
+
+也可以直接在 **插件** 页选择「添加插件」指向本目录。安装后刷新页面，`Ctrl+P` 即生效。
 
 ## License
 
