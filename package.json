@@ -1,6 +1,6 @@
 {
   "name": "dsh-ctrl-p",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Ctrl+P quick open for DeepSeek Harness Web: a centered palette that fuzzy-searches projects and sessions by keyword and opens the chosen one.",
   "type": "module",
   "main": "lib/index.js",
