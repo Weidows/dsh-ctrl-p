@@ -2,6 +2,8 @@
 
 DeepSeek Harness Web 的 Ctrl+P 快速打开：像 VS Code 一样，用关键词跳到项目或会话。
 
+<img src="docs/preview.png" alt="Ctrl+P 快速打开面板：按关键词搜索项目与会话" width="620">
+
 本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
 
 ## 用法
