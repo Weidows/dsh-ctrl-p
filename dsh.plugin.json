@@ -1,10 +1,10 @@
 {
   "id": "dsh-ctrl-p",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "main": "lib/index.js",
   "description": "Ctrl+P quick open for DeepSeek Harness Web: search projects and sessions by keyword and open the chosen one.",
   "engines": {
-    "dsh": "^0.4.0-rc.1"
+    "dsh": ">=0.3.0-rc.2 <0.5.0-0"
   },
   "contributes": {
     "tools": [],
